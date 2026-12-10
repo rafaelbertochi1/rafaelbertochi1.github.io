@@ -18,8 +18,8 @@ PAIRS = [
     # cabeçalho da página
     ('<html lang="pt-BR">', '<html lang="en">'),
     ("<title>Rafael Bertochi · Back-end e Dados</title>", "<title>Rafael Bertochi · Back-end & Data</title>"),
-    ('content="Rafael Bertochi: desenvolvedor back-end e de engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Buscando vaga júnior em Back-end ou Engenharia de Dados."',
-     'content="Rafael Bertochi: back-end and data engineering developer. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Looking for a junior role in Back-end or Data Engineering."'),
+    ('content="Rafael Bertochi: desenvolvedor back-end e de engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Desenvolvedor Júnior na Mayekawa do Brasil."',
+     'content="Rafael Bertochi: back-end and data engineering developer. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Junior Developer at Mayekawa do Brasil."'),
     ('<meta property="og:title" content="Rafael Bertochi · Back-end e Dados">', '<meta property="og:title" content="Rafael Bertochi · Back-end & Data">'),
     ('content="Construo robôs e pipelines de dados em Python que tiram trabalho manual do caminho."',
      'content="I build bots and data pipelines in Python that take manual work out of the way."'),
@@ -48,20 +48,20 @@ PAIRS = [
     # topo
     ('aria-label="Status"', 'aria-label="Status"'),
     ("CLASSE <b>BACK-END + DADOS</b>", "CLASS <b>BACK-END + DATA</b>"),
-    ('aria-label="Progresso de estagiário para júnior"', 'aria-label="Progress from intern to junior"'),
-    ("ESTAGIÁRIO → JÚNIOR", "INTERN → JUNIOR"),
+    ('aria-label="Progresso de júnior para pleno"', 'aria-label="Progress from junior to mid-level"'),
+    ("JÚNIOR → PLENO", "JUNIOR → MID"),
     ("Back-end · Engenharia de dados · Python · SQL", "Back-end · Data engineering · Python · SQL"),
     ("""Construo robôs e pipelines de dados em Python: extraio informação de sistemas
           web e PDFs, trato, valido e gravo em bancos de dados, sem trabalho manual no
-          caminho. Hoje eles rodam em produção no meu estágio.""",
+          caminho. Hoje sou desenvolvedor júnior na Mayekawa do Brasil.""",
      """I build bots and data pipelines in Python: I extract information from web systems
           and PDFs, then clean, validate and load it into databases, with no manual work along
-          the way. Today they run in production at my internship."""),
+          the way. Today I'm a junior developer at Mayekawa do Brasil."""),
     ("▶ Ver projetos", "▶ See projects"),
     ('<span class="now__tag">AGORA</span>', '<span class="now__tag">NOW</span>'),
-    ("Levando a pipeline de laudos para o 3º banco, evoluindo o app de fotos que a equipe usa e codando a base do meu TCC.",
-     "Bringing the appraisal pipeline to a 3rd bank, improving the photo app my team uses and coding the foundation of my thesis."),
-    (">atualizado em out/2026</time>", ">updated Oct 2026</time>"),
+    ("Começando como desenvolvedor júnior na Mayekawa do Brasil, estudando AWS para a Cloud Practitioner e codando a base do meu TCC.",
+     "Starting as a junior developer at Mayekawa do Brasil, studying AWS for the Cloud Practitioner exam and coding the foundation of my thesis."),
+    (">atualizado em dez/2026</time>", ">updated Dec 2026</time>"),
     ('href="assets/cv/Rafael_Bertochi_CV_Backend_Jr.pdf"', 'href="assets/cv/Rafael_Bertochi_Resume_Backend_EN.pdf"'),
     ('href="assets/cv/Rafael_Bertochi_CV_Engenharia_Dados.pdf"', 'href="assets/cv/Rafael_Bertochi_Resume_Data_Engineering_EN.pdf"'),
     ("↓ CV Back-end</a>", "↓ CV Back-end</a>"),
@@ -71,9 +71,9 @@ PAIRS = [
     # projetos
     ("MUNDO 1 · PROJETOS", "WORLD 1 · PROJECTS"),
     ("Missões principais", "Main quests"),
-    ("""Projetos reais do meu estágio, rodando em produção. Os repositórios são versões de
+    ("""Projetos reais do meu estágio, que foram para produção. Os repositórios são versões de
             portfólio: troquei nomes de empresa, sistemas e bancos por nomes genéricos.""",
-     """Real projects from my internship, running in production. The repositories are portfolio
+     """Real projects from my internship that went into production. The repositories are portfolio
             versions: I replaced company, system and bank names with generic ones."""),
     ("<i></i>EM PRODUÇÃO", "<i></i>IN PRODUCTION"),
     ("Robô de cadastro de vistorias", "Inspection registration bot"),
@@ -168,14 +168,16 @@ PAIRS = [
     ("<dt>Base</dt><dd>Mogi das Cruzes, SP</dd>", "<dt>Base</dt><dd>Mogi das Cruzes, SP, Brazil</dd>"),
     ("<dt>Guilda</dt><dd>Fatec Mogi das Cruzes · ADS</dd>", "<dt>Guild</dt><dd>Fatec Mogi das Cruzes · Systems Analysis</dd>"),
     ("<dt>Idiomas</dt><dd>Português (nativo) · Inglês B2 (TOEIC)</dd>", "<dt>Languages</dt><dd>Portuguese (native) · English B2 (TOEIC)</dd>"),
-    ("""Estudo Análise e Desenvolvimento de Sistemas e sou estagiário de dados e
-              desenvolvimento. No dia a dia construo e mantenho em produção automações em
+    ("""Estudo Análise e Desenvolvimento de Sistemas e sou desenvolvedor júnior na Mayekawa
+              do Brasil, onde crio automações e softwares que facilitam o trabalho das equipes.
+              No estágio de dados e desenvolvimento, construí e mantive em produção automações em
               Python que integram sistemas web, endpoints HTTP, arquivos e bancos de dados,
               e pipelines que extraem, validam e gravam no PostgreSQL os dados de laudos em PDF.""",
-     """I study Systems Analysis and Development and work as a data and development intern.
-              Day to day I build and maintain production automations in Python that connect web
-              systems, HTTP endpoints, files and databases, plus pipelines that extract, validate
-              and load data from PDF appraisal reports into PostgreSQL."""),
+     """I study Systems Analysis and Development and work as a junior developer at Mayekawa
+              do Brasil, building automations and software that make teams' work easier. During my
+              data and development internship, I built and maintained production automations in
+              Python that connect web systems, HTTP endpoints, files and databases, plus pipelines
+              that extract, validate and load data from PDF appraisal reports into PostgreSQL."""),
     ("""Trabalho com Git, Docker e investigação de erros por logs, e uso IA agêntica
               (Claude Code) revisando com cuidado tudo o que é gerado antes de ir para produção.
               Tenho base em Java/POO com Spring e em SQL. Antes, na COHAB SP, trabalhei com
@@ -199,7 +201,11 @@ PAIRS = [
 
     # experiência
     ("MUNDO 3 · EXPERIÊNCIA", "WORLD 3 · EXPERIENCE"),
-    ('<p class="save__date">ago/2026 · atual</p>', '<p class="save__date">Aug 2026 · present</p>'),
+    ('<p class="save__date">dez/2026 · atual</p>', '<p class="save__date">Dec 2026 · present</p>'),
+    ('<h3 class="save__role">Desenvolvedor Júnior</h3>', '<h3 class="save__role">Junior Developer</h3>'),
+    ('Desenvolvimento de automações e softwares que facilitam o trabalho das equipes internas.',
+     'Building automations and software tools that make internal teams\' work easier.'),
+    ('<p class="save__date">ago/2026 · nov/2026</p>', '<p class="save__date">Aug 2026 · Nov 2026</p>'),
     ("Estagiário de Dados e Desenvolvimento", "Data and Development Intern"),
     ('Robô em Python e Playwright que exporta relatórios, cadastra propostas e atribui o engenheiro responsável.',
      'Python and Playwright bot that exports reports, registers proposals and assigns the responsible engineer.'),
@@ -251,9 +257,9 @@ PAIRS = [
     ('id="qReset" type="button">Zerar progresso</button>', 'id="qReset" type="button">Reset progress</button>'),
 
     # contato e rodapé
-    ("""Estou procurando minha primeira vaga júnior em Back-end ou Engenharia de Dados.
+    ("""Hoje sou desenvolvedor júnior na Mayekawa do Brasil, mas sigo aberto a negociações.
             Se tiver uma oportunidade ou quiser trocar uma ideia, é só chamar.""",
-     """I'm looking for my first junior role in Back-end or Data Engineering.
+     """I'm a junior developer at Mayekawa do Brasil, and I'm open to new opportunities.
             If you have an opportunity or just want to chat, reach out."""),
     ("▶ Mandar e-mail", "▶ Send an email"),
     ("<span>[copiar]</span>", "<span>[copy]</span>"),
