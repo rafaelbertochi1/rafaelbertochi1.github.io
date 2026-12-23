@@ -178,12 +178,10 @@ PAIRS = [
               Power Platform. During my internship at Uono Sanchez, I built and maintained production automations in
               Python that connect web systems, HTTP endpoints, files and databases, plus pipelines
               that extract, validate and load data from PDF appraisal reports into PostgreSQL."""),
-    ("""Trabalho com Git, Docker e investigação de erros por logs, e uso IA agêntica
-              (Claude Code) revisando com cuidado tudo o que é gerado antes de ir para produção.
+    ("""Trabalho com Git, Docker e investigação de erros por logs.
               Tenho base em Java/POO com Spring. Antes, na COHAB SP, trabalhei com
               análise e tratamento de grandes volumes de dados de crédito imobiliário.""",
-     """I work with Git, Docker and log-based debugging, and I use agentic AI (Claude Code),
-              carefully reviewing everything it generates before it reaches production. I have a
+     """I work with Git, Docker and log-based debugging. I have a
               foundation in Java/OOP with Spring. Before that, at COHAB SP, I analyzed
               and processed large volumes of housing credit data."""),
     ('<h3 class="mini">Atributos</h3>', '<h3 class="mini">Attributes</h3>'),

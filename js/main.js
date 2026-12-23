@@ -452,7 +452,7 @@
     "pytest": "Automated tests on my portfolio projects (bots, pipelines and the photo app), running on GitHub Actions on every push. On the photo app, regression tests compare each output against answer keys from real cases.",
     "Tkinter": "Interface of the photo desktop app I built at Uono Sanchez: photo gallery, ordering, naming and the bank form, packaged as an .exe with PyInstaller.",
     "C++": "Programming logic and data structures in my Fatec courses.",
-    "Claude Code": "Agentic AI in my day-to-day development since my internship at Uono Sanchez, always carefully reviewing the generated code before it reaches production.",
+    "Claude Code": "A development tool I've used day to day since my internship at Uono Sanchez.",
   } : {
     "Python": "Linguagem principal do meu estágio na Uono Sanchez: robôs de cadastro, pipelines de laudos, o app desktop de fotos e a automação do faturamento mensal. Também é a base do meu TCC.",
     "Playwright": "Automação web dos robôs que criei na Uono Sanchez: login, filtros, exportação de relatórios e cadastro de propostas entre dois sistemas, além do download de laudos na pipeline.",
@@ -469,7 +469,7 @@
     "pytest": "Testes automatizados nos projetos do portfólio (robôs, pipelines e o app de fotos), rodando no GitHub Actions a cada push. No app de fotos, testes de regressão comparam cada saída com gabaritos de casos reais.",
     "Tkinter": "Interface do app desktop de fotos que criei na Uono Sanchez: galeria, ordenação, nomes das fotos e formulário do banco, empacotado como .exe com o PyInstaller.",
     "C++": "Lógica de programação e estruturas de dados nas disciplinas da Fatec.",
-    "Claude Code": "IA agêntica no meu dia a dia de desenvolvimento, desde o estágio na Uono Sanchez, sempre revisando com cuidado o código gerado antes de ir para produção.",
+    "Claude Code": "Ferramenta do meu dia a dia de desenvolvimento, desde o estágio na Uono Sanchez.",
   };
   const invInfo = document.getElementById("invInfo");
   const invItems = Array.from(document.querySelectorAll(".inv li"));
