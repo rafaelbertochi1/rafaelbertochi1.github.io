@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rafael Bertochi · Back-end e Dados</title>
-  <meta name="description" content="Rafael Bertochi: desenvolvedor back-end e de engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Desenvolvedor Júnior na Mayekawa do Brasil.">
+  <meta name="description" content="Rafael Bertochi: desenvolvedor back-end com foco em engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Desenvolvedor Júnior na Mayekawa do Brasil.">
   <meta name="theme-color" content="#0b0e14">
   <meta property="og:title" content="Rafael Bertochi · Back-end e Dados">
   <meta property="og:description" content="Construo robôs e pipelines de dados em Python que tiram trabalho manual do caminho.">
@@ -23,11 +23,11 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/fonts.css?v=20261210192417">
-  <link rel="stylesheet" href="css/style.css?v=20261210192417">
-  <link rel="stylesheet" href="css/quest.css?v=20261210192417">
-  <link rel="stylesheet" href="css/companion.css?v=20261210192417">
-  <link rel="stylesheet" href="css/cursor.css?v=20261210192417">
+  <link rel="stylesheet" href="css/fonts.css?v=20261222225558">
+  <link rel="stylesheet" href="css/style.css?v=20261222225558">
+  <link rel="stylesheet" href="css/quest.css?v=20261222225558">
+  <link rel="stylesheet" href="css/companion.css?v=20261222225558">
+  <link rel="stylesheet" href="css/cursor.css?v=20261222225558">
   <script>
     document.documentElement.classList.add('js');
     try { if (localStorage.getItem('rbf-direto') === '1') document.documentElement.classList.add('direto'); } catch (e) {}
@@ -89,7 +89,7 @@
         <p class="hero__pitch">
           Construo robôs e pipelines de dados em Python: extraio informação de sistemas
           web e PDFs, trato, valido e gravo em bancos de dados, sem trabalho manual no
-          caminho. Hoje sou desenvolvedor júnior na Mayekawa do Brasil.
+          caminho.
         </p>
 
         <p class="now">
@@ -142,17 +142,17 @@
             <p class="card__desc">
               Leva o status das inspeções de um portal de laudos para o sistema de gestão da
               empresa: exporta o relatório, cadastra as propostas e atribui o engenheiro
-              responsável. Tudo num único comando, com execução agendada. Substituiu um processo manual.
+              responsável. Tudo num único comando, agendado a cada 6 horas, no lugar de um processo que a equipe fazia à mão.
             </p>
             <p class="card__loot">O que eu resolvi</p>
             <ul class="list">
-              <li>Travas para um fluxo que impacta pagamentos: confirmação por CPF exato, modo prévia, reconferência após cada gravação, idempotência e deduplicação.</li>
+              <li>Travas porque o fluxo mexe no pagamento dos engenheiros: só atribui quando o CPF bate exatamente, roda uma prévia antes de enviar, reconfere cada gravação na tela e nunca envia nada em dobro (idempotência e deduplicação).</li>
               <li>Conferência uma a uma das inspeções canceladas antes de liberar o arquivo. Se a contagem não bate, o robô para e avisa em vez de seguir.</li>
-              <li>Filtros marcados por texto exato, testados contra as listas reais de 22 e 33 status, e tratamento de lista com rolagem virtual.</li>
+              <li>Filtros escolhidos pelo texto exato de cada status, testados nas listas reais de 22 e 33 opções, inclusive em listas que só carregam ao rolar.</li>
               <li>Integração com endpoints HTTP internos e ferramenta própria para mapear telas, frames e seletores.</li>
             </ul>
             <ul class="kpis">
-              <li><b>5</b><small>etapas num comando só</small></li>
+              <li><b>6 min</b><small>por rodada com 21 propostas (à mão, ~1 h)</small></li>
               <li><b>2</b><small>bancos atendidos</small></li>
               <li><b>292</b><small>testes automatizados no CI</small></li>
             </ul>
@@ -177,14 +177,14 @@
             </p>
             <p class="card__loot">O que eu resolvi</p>
             <ul class="list">
-              <li>Download direto pela API da plataforma, com vários PDFs ao mesmo tempo e volta para a tela só quando a API não resolve.</li>
+              <li>Download direto pela API da plataforma, vários PDFs em paralelo, usando o navegador só como plano B quando a API falha.</li>
               <li>Validação do lote inteiro antes de gravar: se algo indica layout novo de PDF, nada é gravado e sai um relatório.</li>
-              <li>Medição da própria taxa de acerto: compara ~20 campos do banco com uma segunda fonte dentro do PDF, numa amostra de 500 laudos.</li>
+              <li>Medição da própria taxa de acerto: 98% em ~20 campos conferidos contra uma segunda fonte dentro do PDF, numa amostra de 500 laudos.</li>
               <li>Geocodificação de endereços sem coordenada (OpenStreetMap → CEP → cidade), com erro típico de ~180 m em 200 laudos testados.</li>
             </ul>
             <ul class="kpis">
               <li><b>3</b><small>bancos clientes em produção</small></li>
-              <li><b>500</b><small>laudos na conferência de acerto</small></li>
+              <li><b>98%</b><small>de acerto em 500 laudos conferidos</small></li>
               <li><b>272</b><small>testes automatizados no CI</small></li>
             </ul>
             <details class="arch">
@@ -231,7 +231,7 @@
               <li>Distribuição como .exe versionado, publicado numa pasta compartilhada e em releases.</li>
             </ul>
             <ul class="kpis">
-              <li><b>6</b><small>versões publicadas em 1 semana</small></li>
+              <li><b>~5 min</b><small>por relatório (antes ~40 min)</small></li>
               <li><b>2</b><small>bancos com modelos próprios</small></li>
               <li><b>21</b><small>testes automatizados no CI</small></li>
             </ul>
@@ -306,27 +306,27 @@
           <div class="sheet__bio">
             <p>
               Estudo Análise e Desenvolvimento de Sistemas e sou desenvolvedor júnior na Mayekawa
-              do Brasil, onde crio automações e softwares que facilitam o trabalho das equipes.
-              No estágio de dados e desenvolvimento, construí e mantive em produção automações em
+              do Brasil, onde crio automações e softwares para as equipes com Python e Power Platform.
+              No estágio na Uono Sanchez, construí e mantive em produção automações em
               Python que integram sistemas web, endpoints HTTP, arquivos e bancos de dados,
               e pipelines que extraem, validam e gravam no PostgreSQL os dados de laudos em PDF.
             </p>
             <p>
               Trabalho com Git, Docker e investigação de erros por logs, e uso IA agêntica
               (Claude Code) revisando com cuidado tudo o que é gerado antes de ir para produção.
-              Tenho base em Java/POO com Spring e em SQL. Antes, na COHAB SP, trabalhei com
-              análise e tratamento de grandes volumes de dados.
+              Tenho base em Java/POO com Spring. Antes, na COHAB SP, trabalhei com
+              análise e tratamento de grandes volumes de dados de crédito imobiliário.
             </p>
           </div>
 
           <div class="sheet__stats">
             <h3 class="mini">Atributos</h3>
             <ul class="stats" id="stats">
-              <li data-lvl="3"><span class="stats__name">Python</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="3"><span class="stats__name">SQL</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
+              <li data-lvl="4"><span class="stats__name">Python</span><span class="stats__bar"></span><span class="stats__tag">AVANÇ</span></li>
+              <li data-lvl="4"><span class="stats__name">SQL</span><span class="stats__bar"></span><span class="stats__tag">AVANÇ</span></li>
               <li data-lvl="3"><span class="stats__name">Playwright</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="3"><span class="stats__name">Java / POO</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="2"><span class="stats__name">Docker</span><span class="stats__bar"></span><span class="stats__tag">BÁS</span></li>
+              <li data-lvl="3"><span class="stats__name">Docker</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
+              <li data-lvl="2"><span class="stats__name">Java / POO</span><span class="stats__bar"></span><span class="stats__tag">BÁS</span></li>
               <li data-lvl="2"><span class="stats__name">HTML / CSS</span><span class="stats__bar"></span><span class="stats__tag">BÁS</span></li>
               <li data-lvl="1"><span class="stats__name">AWS</span><span class="stats__bar"></span><span class="stats__tag">NOÇÕES</span></li>
             </ul>
@@ -357,7 +357,7 @@
             <div class="move move--locked">
               <h3 class="mini">Próximas habilidades</h3>
               <ul class="locked">
-                <li>AWS Cloud Practitioner</li><li>Power Apps</li><li>Power Automate</li><li>Microsserviços</li>
+                <li>AWS Cloud Practitioner</li><li>Microsserviços</li>
               </ul>
             </div>
           </div>
@@ -381,7 +381,8 @@
               <h3 class="save__role">Desenvolvedor Júnior</h3>
               <p class="save__org">Mayekawa do Brasil</p>
               <ul class="list">
-                <li>Desenvolvimento de automações e softwares que facilitam o trabalho das equipes internas.</li>
+                <li>Automações e ferramentas internas que tiram trabalho manual das equipes.</li>
+                <li>Soluções com Python e Microsoft Power Platform: Power BI, Power Apps e Power Automate.</li>
               </ul>
             </div>
           </li>
@@ -397,7 +398,7 @@
                 <li>Pipelines de laudos de três bancos clientes: download pela API, extração de PDFs e carga em PostgreSQL com Docker.</li>
                 <li>App desktop em Python usado pela equipe para montar o relatório fotográfico dos laudos, com versões publicadas e testes de regressão.</li>
                 <li>Faturamento mensal de um cliente bancário automatizado: leitura de laudos em PDF e validação contra a base de preços.</li>
-                <li>Travas em fluxo que impacta pagamentos e correção de bugs em produção a partir de logs.</li>
+                <li>Travas no fluxo que mexe no pagamento dos engenheiros e correção de bugs em produção a partir de logs.</li>
               </ul>
             </div>
           </li>
@@ -411,6 +412,7 @@
               <ul class="list">
                 <li>Análise e tratamento de grandes volumes de dados de crédito imobiliário.</li>
                 <li>Automação de tarefas recorrentes com Excel avançado, macros e VBA.</li>
+                <li>Dashboards de produtividade e faturamento em Power BI.</li>
               </ul>
             </div>
           </li>
@@ -432,9 +434,9 @@
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Python</b><small>Santander Open Academy</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Databases for Developers: Foundations</b><small>Oracle</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Fundamentos do Power BI</b><small>Santander Open Academy</small></li>
+          <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Inglês B2</b><small>TOEIC</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Segurança de Rede</b><small>Cisco</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Laboratório de Hardware</b><small>Cisco</small></li>
-          <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Inglês B2</b><small>TOEIC</small></li>
         </ul>
       </div>
     </section>
@@ -446,7 +448,7 @@
           <p class="section__kicker">FASE BÔNUS · PYTHON</p>
           <h2 class="section__title">Entenda o básico de Python</h2>
           <p class="section__lead">
-            Cinco mini desafios, do mais fácil ao mais difícil. O código vai sendo escrito na sua
+            Cinco minidesafios, do mais fácil ao mais difícil. O código vai sendo escrito na sua
             frente, o robô explica cada parte e você completa as lacunas. No fim, é só rodar no
             terminal e ganhar a conquista. Tudo roda no seu navegador.
           </p>
@@ -523,8 +525,8 @@
           <p class="continue__title">CONTINUE?</p>
           <p class="continue__count" id="countdown" aria-hidden="true">9</p>
           <p class="continue__text">
-            Hoje sou desenvolvedor júnior na Mayekawa do Brasil, mas sigo aberto a negociações.
-            Se tiver uma oportunidade ou quiser trocar uma ideia, é só chamar.
+            Se quiser trocar uma ideia sobre automação, dados ou algum dos projetos,
+            é só chamar.
           </p>
           <div class="hero__cta continue__cta">
             <a class="btn btn--primary" href="mailto:rafaelbertochi1@gmail.com" data-goatcounter-click="contato-email">▶ Mandar e-mail</a>
@@ -553,12 +555,12 @@
 
   <div class="mc" id="mcToasts" aria-live="polite"></div>
 
-  <script src="js/main.js?v=20261210192417"></script>
-  <script src="js/name.js?v=20261210192417"></script>
-  <script src="js/build.js?v=20261210192417"></script>
-  <script src="js/quest.js?v=20261210192417"></script>
-  <script src="js/companion.js?v=20261210192417"></script>
-  <script src="js/cursor.js?v=20261210192417"></script>
+  <script src="js/main.js?v=20261222225558"></script>
+  <script src="js/name.js?v=20261222225558"></script>
+  <script src="js/build.js?v=20261222225558"></script>
+  <script src="js/quest.js?v=20261222225558"></script>
+  <script src="js/companion.js?v=20261222225558"></script>
+  <script src="js/cursor.js?v=20261222225558"></script>
   <!-- Contador de visitas anônimo, sem cookies (GoatCounter) -->
   <script data-goatcounter="https://rafaelbertochi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

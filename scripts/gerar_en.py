@@ -18,8 +18,8 @@ PAIRS = [
     # cabeçalho da página
     ('<html lang="pt-BR">', '<html lang="en">'),
     ("<title>Rafael Bertochi · Back-end e Dados</title>", "<title>Rafael Bertochi · Back-end & Data</title>"),
-    ('content="Rafael Bertochi: desenvolvedor back-end e de engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Desenvolvedor Júnior na Mayekawa do Brasil."',
-     'content="Rafael Bertochi: back-end and data engineering developer. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Junior Developer at Mayekawa do Brasil."'),
+    ('content="Rafael Bertochi: desenvolvedor back-end com foco em engenharia de dados. Robôs e pipelines de dados em Python, Playwright, PostgreSQL e Docker. Desenvolvedor Júnior na Mayekawa do Brasil."',
+     'content="Rafael Bertochi: back-end developer focused on data engineering. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Junior Developer at Mayekawa do Brasil."'),
     ('<meta property="og:title" content="Rafael Bertochi · Back-end e Dados">', '<meta property="og:title" content="Rafael Bertochi · Back-end & Data">'),
     ('content="Construo robôs e pipelines de dados em Python que tiram trabalho manual do caminho."',
      'content="I build bots and data pipelines in Python that take manual work out of the way."'),
@@ -53,10 +53,10 @@ PAIRS = [
     ("Back-end · Engenharia de dados · Python · SQL", "Back-end · Data engineering · Python · SQL"),
     ("""Construo robôs e pipelines de dados em Python: extraio informação de sistemas
           web e PDFs, trato, valido e gravo em bancos de dados, sem trabalho manual no
-          caminho. Hoje sou desenvolvedor júnior na Mayekawa do Brasil.""",
+          caminho.""",
      """I build bots and data pipelines in Python: I extract information from web systems
           and PDFs, then clean, validate and load it into databases, with no manual work along
-          the way. Today I'm a junior developer at Mayekawa do Brasil."""),
+          the way."""),
     ("▶ Ver projetos", "▶ See projects"),
     ('<span class="now__tag">AGORA</span>', '<span class="now__tag">NOW</span>'),
     ("Começando como desenvolvedor júnior na Mayekawa do Brasil, estudando AWS para a Cloud Practitioner e codando a base do meu TCC.",
@@ -79,17 +79,17 @@ PAIRS = [
     ("Robô de cadastro de vistorias", "Inspection registration bot"),
     ("""Leva o status das inspeções de um portal de laudos para o sistema de gestão da
               empresa: exporta o relatório, cadastra as propostas e atribui o engenheiro
-              responsável. Tudo num único comando, com execução agendada. Substituiu um processo manual.""",
+              responsável. Tudo num único comando, agendado a cada 6 horas, no lugar de um processo que a equipe fazia à mão.""",
      """Moves the status of inspections from an appraisal portal into the company's management
               system: it exports the report, registers the proposals and assigns the responsible
-              engineer. All in a single command, on a schedule. It replaced a manual process."""),
+              engineer. All in a single command, scheduled every 6 hours, replacing a process the team used to do by hand."""),
     ("O que eu resolvi", "What I solved"),
-    ("Travas para um fluxo que impacta pagamentos: confirmação por CPF exato, modo prévia, reconferência após cada gravação, idempotência e deduplicação.",
-     "Safeguards for a flow that affects payments: exact taxpayer ID (CPF) match, preview mode, re-check after every write, idempotency and deduplication."),
+    ("Travas porque o fluxo mexe no pagamento dos engenheiros: só atribui quando o CPF bate exatamente, roda uma prévia antes de enviar, reconfere cada gravação na tela e nunca envia nada em dobro (idempotência e deduplicação).",
+     "Safeguards because the flow drives engineers' pay: it only assigns when the taxpayer ID (CPF) matches exactly, runs a preview before sending, re-checks every write on screen and never sends anything twice (idempotency and deduplication)."),
     ("Conferência uma a uma das inspeções canceladas antes de liberar o arquivo. Se a contagem não bate, o robô para e avisa em vez de seguir.",
      "Checks every cancelled inspection one by one before releasing the file. If the count doesn't match, the bot stops and warns instead of carrying on."),
-    ("Filtros marcados por texto exato, testados contra as listas reais de 22 e 33 status, e tratamento de lista com rolagem virtual.",
-     "Filters selected by exact text, tested against the real lists of 22 and 33 statuses, plus handling of a virtually scrolled list."),
+    ("Filtros escolhidos pelo texto exato de cada status, testados nas listas reais de 22 e 33 opções, inclusive em listas que só carregam ao rolar.",
+     "Filters picked by each status's exact text, tested against the real lists of 22 and 33 options, including lists that only load as you scroll."),
     ("Integração com endpoints HTTP internos e ferramenta própria para mapear telas, frames e seletores.",
      "Integration with internal HTTP endpoints and a tool I built to map screens, frames and selectors."),
     ('aria-label="Tecnologias"', 'aria-label="Technologies"'),
@@ -100,12 +100,12 @@ PAIRS = [
               e grava tudo num PostgreSQL, com o lote validado antes de qualquer gravação.""",
      """Downloads property appraisal reports, extracts the data and photos from each PDF
               and loads everything into PostgreSQL, validating the batch before any write."""),
-    ("Download direto pela API da plataforma, com vários PDFs ao mesmo tempo e volta para a tela só quando a API não resolve.",
-     "Downloads straight from the platform's API, several PDFs at a time, falling back to the UI only when the API can't."),
+    ("Download direto pela API da plataforma, vários PDFs em paralelo, usando o navegador só como plano B quando a API falha.",
+     "Downloads straight from the platform's API, several PDFs in parallel, using the browser only as a fallback when the API fails."),
     ("Validação do lote inteiro antes de gravar: se algo indica layout novo de PDF, nada é gravado e sai um relatório.",
      "Validates the whole batch before writing: if anything points to a new PDF layout, nothing is written and a report comes out."),
-    ("Medição da própria taxa de acerto: compara ~20 campos do banco com uma segunda fonte dentro do PDF, numa amostra de 500 laudos.",
-     "Measures its own accuracy: compares ~20 database fields against a second source inside the PDF, on a sample of 500 reports."),
+    ("Medição da própria taxa de acerto: 98% em ~20 campos conferidos contra uma segunda fonte dentro do PDF, numa amostra de 500 laudos.",
+     "Measures its own accuracy: 98% across ~20 fields checked against a second source inside the PDF, on a sample of 500 reports."),
     ("Geocodificação de endereços sem coordenada (OpenStreetMap → CEP → cidade), com erro típico de ~180 m em 200 laudos testados.",
      "Geocodes addresses without coordinates (OpenStreetMap → ZIP code → city), with a typical error of ~180 m across 200 tested reports."),
     ("<summary>Ver a arquitetura</summary>", "<summary>See the architecture</summary>"),
@@ -119,11 +119,11 @@ PAIRS = [
     ("<li><b>Geocodificação</b><small>OpenStreetMap → CEP → cidade, em segundo plano</small></li>",
      "<li><b>Geocoding</b><small>OpenStreetMap → ZIP code → city, in the background</small></li>"),
     ("<small>laudos na amostra de conferência</small>", "<small>reports in the accuracy sample</small>"),
-    ("<small>etapas num comando só</small>", "<small>stages in a single command</small>"),
+    ("<small>por rodada com 21 propostas (à mão, ~1 h)</small>", "<small>per run with 21 proposals (by hand, ~1 h)</small>"),
     ("<small>bancos atendidos</small>", "<small>banks served</small>"),
     ("<small>testes automatizados no CI</small>", "<small>automated tests in CI</small>"),
     ("<small>bancos clientes em produção</small>", "<small>client banks in production</small>"),
-    ("<small>laudos na conferência de acerto</small>", "<small>reports in the accuracy check</small>"),
+    ("<small>de acerto em 500 laudos conferidos</small>", "<small>accuracy across 500 checked reports</small>"),
     ("<i></i>EM USO NA EQUIPE", "<i></i>USED BY MY TEAM"),
     ("App de fotos dos laudos", "Appraisal photo app"),
     ("""Programa de computador que a equipe de avaliação usa todo dia: busca as fotos da
@@ -140,7 +140,7 @@ PAIRS = [
      "Regression tests against answer keys from real cases, so a new version can't break a template that already worked."),
     ("Distribuição como .exe versionado, publicado numa pasta compartilhada e em releases.",
      "Shipped as a versioned .exe, published to a shared folder and as releases."),
-    ("<small>versões publicadas em 1 semana</small>", "<small>versions shipped in 1 week</small>"),
+    ("<small>por relatório (antes ~40 min)</small>", "<small>per report (was ~40 min)</small>"),
     ("<small>bancos com modelos próprios</small>", "<small>banks with their own templates</small>"),
     ("<small>campos comparados com uma 2ª fonte do PDF</small>", "<small>fields checked against a 2nd source in the PDF</small>"),
     ("<small>erro típico da geocodificação</small>", "<small>typical geocoding error</small>"),
@@ -169,25 +169,26 @@ PAIRS = [
     ("<dt>Guilda</dt><dd>Fatec Mogi das Cruzes · ADS</dd>", "<dt>Guild</dt><dd>Fatec Mogi das Cruzes · Systems Analysis</dd>"),
     ("<dt>Idiomas</dt><dd>Português (nativo) · Inglês B2 (TOEIC)</dd>", "<dt>Languages</dt><dd>Portuguese (native) · English B2 (TOEIC)</dd>"),
     ("""Estudo Análise e Desenvolvimento de Sistemas e sou desenvolvedor júnior na Mayekawa
-              do Brasil, onde crio automações e softwares que facilitam o trabalho das equipes.
-              No estágio de dados e desenvolvimento, construí e mantive em produção automações em
+              do Brasil, onde crio automações e softwares para as equipes com Python e Power Platform.
+              No estágio na Uono Sanchez, construí e mantive em produção automações em
               Python que integram sistemas web, endpoints HTTP, arquivos e bancos de dados,
               e pipelines que extraem, validam e gravam no PostgreSQL os dados de laudos em PDF.""",
      """I study Systems Analysis and Development and work as a junior developer at Mayekawa
-              do Brasil, building automations and software that make teams' work easier. During my
-              data and development internship, I built and maintained production automations in
+              do Brasil, building automations and software for internal teams with Python and the
+              Power Platform. During my internship at Uono Sanchez, I built and maintained production automations in
               Python that connect web systems, HTTP endpoints, files and databases, plus pipelines
               that extract, validate and load data from PDF appraisal reports into PostgreSQL."""),
     ("""Trabalho com Git, Docker e investigação de erros por logs, e uso IA agêntica
               (Claude Code) revisando com cuidado tudo o que é gerado antes de ir para produção.
-              Tenho base em Java/POO com Spring e em SQL. Antes, na COHAB SP, trabalhei com
-              análise e tratamento de grandes volumes de dados.""",
+              Tenho base em Java/POO com Spring. Antes, na COHAB SP, trabalhei com
+              análise e tratamento de grandes volumes de dados de crédito imobiliário.""",
      """I work with Git, Docker and log-based debugging, and I use agentic AI (Claude Code),
               carefully reviewing everything it generates before it reaches production. I have a
-              foundation in Java/OOP with Spring and in SQL. Before that, at COHAB SP, I analyzed
-              and processed large volumes of data."""),
+              foundation in Java/OOP with Spring. Before that, at COHAB SP, I analyzed
+              and processed large volumes of housing credit data."""),
     ('<h3 class="mini">Atributos</h3>', '<h3 class="mini">Attributes</h3>'),
     ('<span class="stats__name">Java / POO</span>', '<span class="stats__name">Java / OOP</span>'),
+    ('<span class="stats__tag">AVANÇ</span>', '<span class="stats__tag">ADV</span>'),
     ('<span class="stats__tag">BÁS</span>', '<span class="stats__tag">BAS</span>'),
     ('<span class="stats__tag">NOÇÕES</span>', '<span class="stats__tag">INTRO</span>'),
     ('<h3 class="mini">Inventário</h3>', '<h3 class="mini">Inventory</h3>'),
@@ -203,8 +204,10 @@ PAIRS = [
     ("MUNDO 3 · EXPERIÊNCIA", "WORLD 3 · EXPERIENCE"),
     ('<p class="save__date">dez/2026 · atual</p>', '<p class="save__date">Dec 2026 · present</p>'),
     ('<h3 class="save__role">Desenvolvedor Júnior</h3>', '<h3 class="save__role">Junior Developer</h3>'),
-    ('Desenvolvimento de automações e softwares que facilitam o trabalho das equipes internas.',
-     'Building automations and software tools that make internal teams\' work easier.'),
+    ("Automações e ferramentas internas que tiram trabalho manual das equipes.",
+     "Internal automations and tools that take manual work off the teams' plates."),
+    ("Soluções com Python e Microsoft Power Platform: Power BI, Power Apps e Power Automate.",
+     "Solutions with Python and Microsoft Power Platform: Power BI, Power Apps and Power Automate."),
     ('<p class="save__date">ago/2026 · nov/2026</p>', '<p class="save__date">Aug 2026 · Nov 2026</p>'),
     ("Estagiário de Dados e Desenvolvimento", "Data and Development Intern"),
     ('Robô em Python e Playwright que exporta relatórios, cadastra propostas e atribui o engenheiro responsável.',
@@ -215,13 +218,14 @@ PAIRS = [
      'Python desktop app my team uses to build the photo report of each appraisal, with versioned releases and regression tests.'),
     ('Faturamento mensal de um cliente bancário automatizado: leitura de laudos em PDF e validação contra a base de preços.',
      'Automated monthly billing for a banking client: reading PDF reports and validating them against the price table.'),
-    ('Travas em fluxo que impacta pagamentos e correção de bugs em produção a partir de logs.',
-     'Safeguards on a payment-related flow and production bug fixes from logs.'),
+    ("Travas no fluxo que mexe no pagamento dos engenheiros e correção de bugs em produção a partir de logs.",
+     "Safeguards on the flow that drives engineers' pay, and production bug fixes from logs."),
     ('<p class="save__date">jan/2025 · fev/2026</p>', '<p class="save__date">Jan 2025 · Feb 2026</p>'),
     ("Estagiário de Análise e Tratamento de Dados", "Data Analysis and Processing Intern"),
     ('Análise e tratamento de grandes volumes de dados de crédito imobiliário.',
      'Analyzed and processed large volumes of housing credit data.'),
     ("Automação de tarefas recorrentes com Excel avançado, macros e VBA.", "Automated recurring tasks with advanced Excel, macros and VBA."),
+    ("Dashboards de produtividade e faturamento em Power BI.", "Productivity and billing dashboards in Power BI."),
     ('<p class="save__date">ago/2024 · dez/2027 (previsão)</p>', '<p class="save__date">Aug 2024 · Dec 2027 (expected)</p>'),
     ("Tecnologia em Análise e Desenvolvimento de Sistemas", "Associate Degree in Systems Analysis and Development"),
     ("Conquistas desbloqueadas <span>· cursos e certificados</span>", "Achievements unlocked <span>· courses and certificates</span>"),
@@ -235,10 +239,10 @@ PAIRS = [
     # desafios python
     ("FASE BÔNUS · PYTHON", "BONUS STAGE · PYTHON"),
     ("Entenda o básico de Python", "Learn the basics of Python"),
-    ("""Cinco mini desafios, do mais fácil ao mais difícil. O código vai sendo escrito na sua
+    ("""Cinco minidesafios, do mais fácil ao mais difícil. O código vai sendo escrito na sua
             frente, o robô explica cada parte e você completa as lacunas. No fim, é só rodar no
             terminal e ganhar a conquista. Tudo roda no seu navegador.""",
-     """Five mini challenges, from easiest to hardest. The code gets typed in front of you,
+     """Five mini-challenges, from easiest to hardest. The code gets typed in front of you,
             the robot explains each part and you fill in the blanks. At the end, just run it in
             the terminal and earn the achievement. Everything runs in your browser."""),
     ('aria-label="Desafios"', 'aria-label="Challenges"'),
@@ -257,10 +261,10 @@ PAIRS = [
     ('id="qReset" type="button">Zerar progresso</button>', 'id="qReset" type="button">Reset progress</button>'),
 
     # contato e rodapé
-    ("""Hoje sou desenvolvedor júnior na Mayekawa do Brasil, mas sigo aberto a negociações.
-            Se tiver uma oportunidade ou quiser trocar uma ideia, é só chamar.""",
-     """I'm a junior developer at Mayekawa do Brasil, and I'm open to new opportunities.
-            If you have an opportunity or just want to chat, reach out."""),
+    ("""Se quiser trocar uma ideia sobre automação, dados ou algum dos projetos,
+            é só chamar.""",
+     """If you'd like to chat about automation, data or any of these projects,
+            just reach out."""),
     ("▶ Mandar e-mail", "▶ Send an email"),
     ("<span>[copiar]</span>", "<span>[copy]</span>"),
     ("""            Currículo:

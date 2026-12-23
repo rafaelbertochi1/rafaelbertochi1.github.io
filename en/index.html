@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rafael Bertochi · Back-end & Data</title>
-  <meta name="description" content="Rafael Bertochi: back-end and data engineering developer. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Junior Developer at Mayekawa do Brasil.">
+  <meta name="description" content="Rafael Bertochi: back-end developer focused on data engineering. Bots and data pipelines in Python, Playwright, PostgreSQL and Docker. Junior Developer at Mayekawa do Brasil.">
   <meta name="theme-color" content="#0b0e14">
   <meta property="og:title" content="Rafael Bertochi · Back-end & Data">
   <meta property="og:description" content="I build bots and data pipelines in Python that take manual work out of the way.">
@@ -23,11 +23,11 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261210192417">
-  <link rel="stylesheet" href="../css/style.css?v=20261210192417">
-  <link rel="stylesheet" href="../css/quest.css?v=20261210192417">
-  <link rel="stylesheet" href="../css/companion.css?v=20261210192417">
-  <link rel="stylesheet" href="../css/cursor.css?v=20261210192417">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261222225558">
+  <link rel="stylesheet" href="../css/style.css?v=20261222225558">
+  <link rel="stylesheet" href="../css/quest.css?v=20261222225558">
+  <link rel="stylesheet" href="../css/companion.css?v=20261222225558">
+  <link rel="stylesheet" href="../css/cursor.css?v=20261222225558">
   <script>
     document.documentElement.classList.add('js');
     try { if (localStorage.getItem('rbf-direto') === '1') document.documentElement.classList.add('direto'); } catch (e) {}
@@ -89,7 +89,7 @@
         <p class="hero__pitch">
           I build bots and data pipelines in Python: I extract information from web systems
           and PDFs, then clean, validate and load it into databases, with no manual work along
-          the way. Today I'm a junior developer at Mayekawa do Brasil.
+          the way.
         </p>
 
         <p class="now">
@@ -142,17 +142,17 @@
             <p class="card__desc">
               Moves the status of inspections from an appraisal portal into the company's management
               system: it exports the report, registers the proposals and assigns the responsible
-              engineer. All in a single command, on a schedule. It replaced a manual process.
+              engineer. All in a single command, scheduled every 6 hours, replacing a process the team used to do by hand.
             </p>
             <p class="card__loot">What I solved</p>
             <ul class="list">
-              <li>Safeguards for a flow that affects payments: exact taxpayer ID (CPF) match, preview mode, re-check after every write, idempotency and deduplication.</li>
+              <li>Safeguards because the flow drives engineers' pay: it only assigns when the taxpayer ID (CPF) matches exactly, runs a preview before sending, re-checks every write on screen and never sends anything twice (idempotency and deduplication).</li>
               <li>Checks every cancelled inspection one by one before releasing the file. If the count doesn't match, the bot stops and warns instead of carrying on.</li>
-              <li>Filters selected by exact text, tested against the real lists of 22 and 33 statuses, plus handling of a virtually scrolled list.</li>
+              <li>Filters picked by each status's exact text, tested against the real lists of 22 and 33 options, including lists that only load as you scroll.</li>
               <li>Integration with internal HTTP endpoints and a tool I built to map screens, frames and selectors.</li>
             </ul>
             <ul class="kpis">
-              <li><b>5</b><small>stages in a single command</small></li>
+              <li><b>6 min</b><small>per run with 21 proposals (by hand, ~1 h)</small></li>
               <li><b>2</b><small>banks served</small></li>
               <li><b>292</b><small>automated tests in CI</small></li>
             </ul>
@@ -177,14 +177,14 @@
             </p>
             <p class="card__loot">What I solved</p>
             <ul class="list">
-              <li>Downloads straight from the platform's API, several PDFs at a time, falling back to the UI only when the API can't.</li>
+              <li>Downloads straight from the platform's API, several PDFs in parallel, using the browser only as a fallback when the API fails.</li>
               <li>Validates the whole batch before writing: if anything points to a new PDF layout, nothing is written and a report comes out.</li>
-              <li>Measures its own accuracy: compares ~20 database fields against a second source inside the PDF, on a sample of 500 reports.</li>
+              <li>Measures its own accuracy: 98% across ~20 fields checked against a second source inside the PDF, on a sample of 500 reports.</li>
               <li>Geocodes addresses without coordinates (OpenStreetMap → ZIP code → city), with a typical error of ~180 m across 200 tested reports.</li>
             </ul>
             <ul class="kpis">
               <li><b>3</b><small>client banks in production</small></li>
-              <li><b>500</b><small>reports in the accuracy check</small></li>
+              <li><b>98%</b><small>accuracy across 500 checked reports</small></li>
               <li><b>272</b><small>automated tests in CI</small></li>
             </ul>
             <details class="arch">
@@ -231,7 +231,7 @@
               <li>Shipped as a versioned .exe, published to a shared folder and as releases.</li>
             </ul>
             <ul class="kpis">
-              <li><b>6</b><small>versions shipped in 1 week</small></li>
+              <li><b>~5 min</b><small>per report (was ~40 min)</small></li>
               <li><b>2</b><small>banks with their own templates</small></li>
               <li><b>21</b><small>automated tests in CI</small></li>
             </ul>
@@ -306,27 +306,27 @@
           <div class="sheet__bio">
             <p>
               I study Systems Analysis and Development and work as a junior developer at Mayekawa
-              do Brasil, building automations and software that make teams' work easier. During my
-              data and development internship, I built and maintained production automations in
+              do Brasil, building automations and software for internal teams with Python and the
+              Power Platform. During my internship at Uono Sanchez, I built and maintained production automations in
               Python that connect web systems, HTTP endpoints, files and databases, plus pipelines
               that extract, validate and load data from PDF appraisal reports into PostgreSQL.
             </p>
             <p>
               I work with Git, Docker and log-based debugging, and I use agentic AI (Claude Code),
               carefully reviewing everything it generates before it reaches production. I have a
-              foundation in Java/OOP with Spring and in SQL. Before that, at COHAB SP, I analyzed
-              and processed large volumes of data.
+              foundation in Java/OOP with Spring. Before that, at COHAB SP, I analyzed
+              and processed large volumes of housing credit data.
             </p>
           </div>
 
           <div class="sheet__stats">
             <h3 class="mini">Attributes</h3>
             <ul class="stats" id="stats">
-              <li data-lvl="3"><span class="stats__name">Python</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="3"><span class="stats__name">SQL</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
+              <li data-lvl="4"><span class="stats__name">Python</span><span class="stats__bar"></span><span class="stats__tag">ADV</span></li>
+              <li data-lvl="4"><span class="stats__name">SQL</span><span class="stats__bar"></span><span class="stats__tag">ADV</span></li>
               <li data-lvl="3"><span class="stats__name">Playwright</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="3"><span class="stats__name">Java / OOP</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
-              <li data-lvl="2"><span class="stats__name">Docker</span><span class="stats__bar"></span><span class="stats__tag">BAS</span></li>
+              <li data-lvl="3"><span class="stats__name">Docker</span><span class="stats__bar"></span><span class="stats__tag">INT</span></li>
+              <li data-lvl="2"><span class="stats__name">Java / OOP</span><span class="stats__bar"></span><span class="stats__tag">BAS</span></li>
               <li data-lvl="2"><span class="stats__name">HTML / CSS</span><span class="stats__bar"></span><span class="stats__tag">BAS</span></li>
               <li data-lvl="1"><span class="stats__name">AWS</span><span class="stats__bar"></span><span class="stats__tag">INTRO</span></li>
             </ul>
@@ -357,7 +357,7 @@
             <div class="move move--locked">
               <h3 class="mini">Next skills</h3>
               <ul class="locked">
-                <li>AWS Cloud Practitioner</li><li>Power Apps</li><li>Power Automate</li><li>Microservices</li>
+                <li>AWS Cloud Practitioner</li><li>Microservices</li>
               </ul>
             </div>
           </div>
@@ -381,7 +381,8 @@
               <h3 class="save__role">Junior Developer</h3>
               <p class="save__org">Mayekawa do Brasil</p>
               <ul class="list">
-                <li>Building automations and software tools that make internal teams' work easier.</li>
+                <li>Internal automations and tools that take manual work off the teams' plates.</li>
+                <li>Solutions with Python and Microsoft Power Platform: Power BI, Power Apps and Power Automate.</li>
               </ul>
             </div>
           </li>
@@ -397,7 +398,7 @@
                 <li>Appraisal pipelines for three client banks: API downloads, PDF extraction and loading into PostgreSQL with Docker.</li>
                 <li>Python desktop app my team uses to build the photo report of each appraisal, with versioned releases and regression tests.</li>
                 <li>Automated monthly billing for a banking client: reading PDF reports and validating them against the price table.</li>
-                <li>Safeguards on a payment-related flow and production bug fixes from logs.</li>
+                <li>Safeguards on the flow that drives engineers' pay, and production bug fixes from logs.</li>
               </ul>
             </div>
           </li>
@@ -411,6 +412,7 @@
               <ul class="list">
                 <li>Analyzed and processed large volumes of housing credit data.</li>
                 <li>Automated recurring tasks with advanced Excel, macros and VBA.</li>
+                <li>Productivity and billing dashboards in Power BI.</li>
               </ul>
             </div>
           </li>
@@ -432,9 +434,9 @@
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Python</b><small>Santander Open Academy</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Databases for Developers: Foundations</b><small>Oracle</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Power BI Fundamentals</b><small>Santander Open Academy</small></li>
+          <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>English B2</b><small>TOEIC</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Network Security</b><small>Cisco</small></li>
           <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>Hardware Lab</b><small>Cisco</small></li>
-          <li class="trophy reveal"><span data-sprite="trophy" aria-hidden="true"></span><b>English B2</b><small>TOEIC</small></li>
         </ul>
       </div>
     </section>
@@ -446,7 +448,7 @@
           <p class="section__kicker">BONUS STAGE · PYTHON</p>
           <h2 class="section__title">Learn the basics of Python</h2>
           <p class="section__lead">
-            Five mini challenges, from easiest to hardest. The code gets typed in front of you,
+            Five mini-challenges, from easiest to hardest. The code gets typed in front of you,
             the robot explains each part and you fill in the blanks. At the end, just run it in
             the terminal and earn the achievement. Everything runs in your browser.
           </p>
@@ -523,8 +525,8 @@
           <p class="continue__title">CONTINUE?</p>
           <p class="continue__count" id="countdown" aria-hidden="true">9</p>
           <p class="continue__text">
-            I'm a junior developer at Mayekawa do Brasil, and I'm open to new opportunities.
-            If you have an opportunity or just want to chat, reach out.
+            If you'd like to chat about automation, data or any of these projects,
+            just reach out.
           </p>
           <div class="hero__cta continue__cta">
             <a class="btn btn--primary" href="mailto:rafaelbertochi1@gmail.com" data-goatcounter-click="en-contato-email">▶ Send an email</a>
@@ -553,12 +555,12 @@
 
   <div class="mc" id="mcToasts" aria-live="polite"></div>
 
-  <script src="../js/main.js?v=20261210192417"></script>
-  <script src="../js/name.js?v=20261210192417"></script>
-  <script src="../js/build.js?v=20261210192417"></script>
-  <script src="../js/quest.js?v=20261210192417"></script>
-  <script src="../js/companion.js?v=20261210192417"></script>
-  <script src="../js/cursor.js?v=20261210192417"></script>
+  <script src="../js/main.js?v=20261222225558"></script>
+  <script src="../js/name.js?v=20261222225558"></script>
+  <script src="../js/build.js?v=20261222225558"></script>
+  <script src="../js/quest.js?v=20261222225558"></script>
+  <script src="../js/companion.js?v=20261222225558"></script>
+  <script src="../js/cursor.js?v=20261222225558"></script>
   <!-- Contador de visitas anônimo, sem cookies (GoatCounter) -->
   <script data-goatcounter="https://rafaelbertochi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
